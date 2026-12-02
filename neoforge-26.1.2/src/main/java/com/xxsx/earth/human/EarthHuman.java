@@ -20,6 +20,7 @@ public class EarthHuman {
 
     public EarthHuman(IEventBus modBus, ModContainer modContainer) {
         modContainer.registerConfig(ModConfig.Type.COMMON, EarthHumanConfig.SPEC);
+        HumanEnergyBridge.register();
         EarthHumanEffects.register(modBus);
         EarthHumanBlocks.register(modBus);
         EarthHumanItems.register(modBus);
