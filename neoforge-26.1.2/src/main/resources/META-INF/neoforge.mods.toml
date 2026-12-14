@@ -4,7 +4,7 @@ license="All Rights Reserved"
 
 [[mods]]
 modId="earth_human"
-version="0.2.1"
+version="0.2.2"
 displayName="地球：人类 (Earth: Human)"
 description='''
 In-development beta for Minecraft 26.1.2 + NeoForge 26.1.2.124.

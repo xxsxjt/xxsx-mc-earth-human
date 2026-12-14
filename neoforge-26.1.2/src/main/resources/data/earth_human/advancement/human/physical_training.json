@@ -1,0 +1,34 @@
+{
+  "parent": "earth_human:human/root",
+  "display": {
+    "icon": {
+      "id": "earth_human:simple_dumbbell"
+    },
+    "title": {
+      "translate": "advancement.earth_human.physical_training.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.physical_training.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:training_mat",
+              "earth_human:resistance_band",
+              "earth_human:simple_dumbbell"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 85
+  }
+}

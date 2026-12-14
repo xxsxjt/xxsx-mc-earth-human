@@ -1,0 +1,35 @@
+{
+  "parent": "earth_human:human/hydration",
+  "display": {
+    "icon": {
+      "id": "earth_human:simple_thermometer"
+    },
+    "title": {
+      "translate": "advancement.earth_human.thermal_care.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.thermal_care.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:simple_thermometer",
+              "earth_human:cooling_pack",
+              "earth_human:heat_pack",
+              "earth_human:emergency_blanket"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

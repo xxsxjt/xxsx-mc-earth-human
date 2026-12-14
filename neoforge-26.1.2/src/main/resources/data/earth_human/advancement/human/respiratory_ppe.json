@@ -1,0 +1,33 @@
+{
+  "parent": "earth_human:human/root",
+  "display": {
+    "icon": {
+      "id": "earth_human:dust_mask"
+    },
+    "title": {
+      "translate": "advancement.earth_human.respiratory_ppe.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.respiratory_ppe.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:cloth_mask",
+              "earth_human:dust_mask"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 45
+  }
+}

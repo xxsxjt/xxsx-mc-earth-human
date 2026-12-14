@@ -384,5 +384,21 @@
   "screen.earth_human.cultivation_hub.theology.blessed": "Blessed Grace Active",
   "screen.earth_human.cultivation_hub.theology.serenity": "Serenity Prayer Active",
   "screen.earth_human.cultivation_hub.theology.ready": "Ready to Pray",
-  "screen.earth_human.cultivation_hub.card.the.active_desc": "Piety: %s/100 (%s). Preach, build Sanctum, and channel Exorcism & Blessed Grace."
+  "screen.earth_human.cultivation_hub.card.the.active_desc": "Piety: %s/100 (%s). Preach, build Sanctum, and channel Exorcism & Blessed Grace.",
+  "advancement.earth_human.root.title": "Human Physiology",
+  "advancement.earth_human.root.desc": "Manage hydration, body temperature, limb injuries, air quality, and physical conditioning.",
+  "advancement.earth_human.hydration.title": "Hydration First",
+  "advancement.earth_human.hydration.desc": "Craft a Canteen and keep clean drinking water ready for long expeditions.",
+  "advancement.earth_human.electrolytes.title": "Electrolyte Balance",
+  "advancement.earth_human.electrolytes.desc": "Prepare purification tablets, oral rehydration salts, or a Rehydration Drink.",
+  "advancement.earth_human.thermal_care.title": "Thermal Regulation",
+  "advancement.earth_human.thermal_care.desc": "Craft a Thermometer, Cooling/Heat Pack, or Emergency Blanket to survive extreme climates.",
+  "advancement.earth_human.first_aid.title": "Field First Aid",
+  "advancement.earth_human.first_aid.desc": "Prepare Clean Cloth or Bandages to stop bleeding and dress wounds.",
+  "advancement.earth_human.trauma_kit.title": "Trauma & Fracture Care",
+  "advancement.earth_human.trauma_kit.desc": "Assemble a Basic First Aid Kit or Orthopedic Splint for serious limb injuries.",
+  "advancement.earth_human.respiratory_ppe.title": "Clean Air, Clear Lungs",
+  "advancement.earth_human.respiratory_ppe.desc": "Craft a Cloth Mask or Dust Mask to filter smoke, dust, and toxic industrial air.",
+  "advancement.earth_human.physical_training.title": "Daily Conditioning",
+  "advancement.earth_human.physical_training.desc": "Craft a Training Mat, Resistance Band, or Dumbbell to build lasting physical endurance."
 }

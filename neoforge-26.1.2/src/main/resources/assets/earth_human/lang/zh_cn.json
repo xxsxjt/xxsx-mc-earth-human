@@ -384,5 +384,21 @@
   "screen.earth_human.cultivation_hub.theology.blessed": "祝祷恩宠生效中",
   "screen.earth_human.cultivation_hub.theology.serenity": "宁静祷告生效中",
   "screen.earth_human.cultivation_hub.theology.ready": "可祝祷/布道",
-  "screen.earth_human.cultivation_hub.card.the.active_desc": "虔诚度：%s/100（%s）。布道洗礼、积累圣所值，施放驱魔圣光与祝圣恩宠。"
+  "screen.earth_human.cultivation_hub.card.the.active_desc": "虔诚度：%s/100（%s）。布道洗礼、积累圣所值，施放驱魔圣光与祝圣恩宠。",
+  "advancement.earth_human.root.title": "人体生理生存",
+  "advancement.earth_human.root.desc": "关注补水、体温、部位伤病、空气防护与日常体能锻炼，在硬核地球中活下来。",
+  "advancement.earth_human.hydration.title": "补水为先",
+  "advancement.earth_human.hydration.desc": "制作水壶并备好干净饮水，防止远行途中脱水与体力崩溃。",
+  "advancement.earth_human.electrolytes.title": "电解质平衡",
+  "advancement.earth_human.electrolytes.desc": "备好净水片、口服补液盐、电解质片或补液饮料以应对高强度消耗。",
+  "advancement.earth_human.thermal_care.title": "体温调控",
+  "advancement.earth_human.thermal_care.desc": "制作简易体温计、冰袋、暖贴或急救保温毯，应对酷暑与严寒环境。",
+  "advancement.earth_human.first_aid.title": "野外急救",
+  "advancement.earth_human.first_aid.desc": "制作洁净布或绷带，及时止血并处理四肢与躯干外伤。",
+  "advancement.earth_human.trauma_kit.title": "创伤与骨折处置",
+  "advancement.earth_human.trauma_kit.desc": "组装基础急救包或骨科夹板，应对严重骨折与复合创伤。",
+  "advancement.earth_human.respiratory_ppe.title": "呼吸防护",
+  "advancement.earth_human.respiratory_ppe.desc": "制作布口罩或防尘口罩，在矿洞粉尘与工业烟雾环境中保护呼吸系统。",
+  "advancement.earth_human.physical_training.title": "日常体能锻体",
+  "advancement.earth_human.physical_training.desc": "制作训练垫、弹力带或哑铃，持续锻炼以提升体能上限与恢复力。"
 }

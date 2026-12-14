@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "earth_human:field_health_note"
+    },
+    "title": {
+      "translate": "advancement.earth_human.root.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.root.desc"
+    },
+    "frame": "task",
+    "background": "minecraft:block/oak_planks",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "rewards": {
+    "experience": 10
+  }
+}

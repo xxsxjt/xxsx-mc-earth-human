@@ -1,0 +1,33 @@
+{
+  "parent": "earth_human:human/first_aid",
+  "display": {
+    "icon": {
+      "id": "earth_human:basic_first_aid_kit"
+    },
+    "title": {
+      "translate": "advancement.earth_human.trauma_kit.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.trauma_kit.desc"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:basic_first_aid_kit",
+              "earth_human:orthopedic_splint"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 90
+  }
+}

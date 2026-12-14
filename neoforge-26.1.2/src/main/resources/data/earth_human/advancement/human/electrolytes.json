@@ -1,0 +1,35 @@
+{
+  "parent": "earth_human:human/hydration",
+  "display": {
+    "icon": {
+      "id": "earth_human:rehydration_drink"
+    },
+    "title": {
+      "translate": "advancement.earth_human.electrolytes.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.electrolytes.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:oral_rehydration_salts",
+              "earth_human:electrolyte_tablet",
+              "earth_human:rehydration_drink",
+              "earth_human:water_purification_tablet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 50
+  }
+}

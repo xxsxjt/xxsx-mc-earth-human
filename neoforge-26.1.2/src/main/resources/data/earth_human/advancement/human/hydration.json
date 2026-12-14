@@ -1,0 +1,33 @@
+{
+  "parent": "earth_human:human/root",
+  "display": {
+    "icon": {
+      "id": "earth_human:filled_canteen"
+    },
+    "title": {
+      "translate": "advancement.earth_human.hydration.title"
+    },
+    "description": {
+      "translate": "advancement.earth_human.hydration.desc"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "has_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "earth_human:canteen",
+              "earth_human:filled_canteen"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "experience": 35
+  }
+}
